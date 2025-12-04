@@ -3,7 +3,7 @@
 session_start(); // Must be first
 
 // Database connection
-$conn = new mysqli("25rp18841_db", "root", "rootpassword", "25rp18841_shareride_db");
+$conn = new mysqli("25rp18661_db", "root", "rootpassword", "25rp186611_shareride_db");
 
 if(isset($_POST['login'])){
     $email = $_POST['email'];
