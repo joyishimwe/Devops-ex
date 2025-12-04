@@ -3,10 +3,10 @@
 // registration.php
 session_start();
 
-$db_host = '25rp18841_db';
+$db_host = '25rp18661_db';
 $db_user = 'root';
 $db_pass = 'rootpassword';
-$db_name = '25rp18841_shareride_db';
+$db_name = '25rp18661_shareride_db';
 
 $conn = new mysqli($db_host, $db_user, $db_pass, $db_name);
 if ($conn->connect_error) {
