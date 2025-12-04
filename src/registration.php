@@ -57,7 +57,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html>
 <head>
   <meta charset="utf-8">
-  <title>Register - ShareRide</title>
+  <title>Register - New Vision ltd</title>
 </head>
 <body>
   <h1>Register</h1>
