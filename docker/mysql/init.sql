@@ -1,8 +1,8 @@
 
 
 -- init.sql: creates table tbl_users
-CREATE DATABASE IF NOT EXISTS `25rp18841_shareride_db` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE `25rp18841_shareride_db`;
+CREATE DATABASE IF NOT EXISTS `25rp18661_shareride_db` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE `25rp18661_shareride_db`;
 
 CREATE TABLE IF NOT EXISTS `tbl_users` (
   `user_id` INT AUTO_INCREMENT PRIMARY KEY,
